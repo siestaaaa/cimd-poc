@@ -1,0 +1,17 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/siestaaaa/cimd-poc@main/client.json",
+  "client_name": "sec-cimd-second",
+  "client_uri": "https://example.com/",
+  "redirect_uris": [
+    "https://example.com/cb2"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "logo_uri": "https://example.com/logo.png"
+}
